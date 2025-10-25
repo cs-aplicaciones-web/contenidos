@@ -1,26 +1,52 @@
 [
   {
     "id": 1,
-    "titulo": "Dune",
-    "imagen": "dune.jpg",
-    "genero": "Aventura",
-    "sinopsis": "Un joven emprende una misión para salvar su mundo.",
-    "trailer": "https://www.youtube.com/embed/mSY_NbSmaUI"
+    "titulo": "Dune: Part Two",
+    "generos": ["Sci-Fi", "Aventura"],
+    "imagen": "img/peliculas/dune2.jpg",
+    "sinopsis": "Paul Atreides se une a Chani y a los Fremen para liderar la resistencia contra las casas que traicionaron a su familia. Mientras aprende a dominar el desierto y a montar gusanos de arena, enfrenta una profecía que lo señala como salvador. Entre su amor y el destino de millones, debe decidir qué sacrificios son aceptables. La historia explora poder, fanatismo y consecuencias.",
+    "trailer": "https://www.youtube.com/embed/Way9Dexny3w",
+    "estreno": "2024-03-01",
+    "precios": { "estreno": 6.99, "normal": 3.99 }
   },
   {
     "id": 2,
-    "titulo": "50 primeras citas",
-    "imagen": "50-primeras-citas.jpg",
-    "genero": "Comedia",
-    "sinopsis": "Henry se enamora de Lucy, una mujer con pérdida de memoria a corto plazo.",
-    "trailer": "https://www.youtube.com/embed/17KJk3ErIx0"
+    "titulo": "Oppenheimer",
+    "generos": ["Drama", "Biografía"],
+    "imagen": "img/peliculas/oppenheimer.jpg",
+    "sinopsis": "El físico J. Robert Oppenheimer lidera el Proyecto Manhattan para crear la primera bomba atómica. La película muestra el vértigo científico, la presión política y el dilema moral de un hombre que comprende el alcance de su invento. Con montaje no lineal y actuaciones intensas, se entrelazan gloria, culpa y juicios públicos que ponen en juego reputación, patria y conciencia.",
+    "trailer": "https://www.youtube.com/embed/uYPbbksJxIg",
+    "estreno": "2023-07-21",
+    "precios": { "estreno": 6.49, "normal": 3.79 }
   },
   {
     "id": 3,
-    "titulo": "Batman Caballero de la Noche",
-    "imagen": "batman-caballero-de-la-noche.webp",
-    "genero": "Acción",
-    "sinopsis": "La película comienza con el violento robo de uno de los bancos de la mafia por una banda de payasos.",
-    "trailer": "https://www.youtube.com/embed/dzQtWkpc2-c"
+    "titulo": "Barbie",
+    "generos": ["Comedia", "Aventura"],
+    "imagen": "img/peliculas/barbie.jpg",
+    "sinopsis": "Barbie vive en Barbieland, un mundo perfecto donde todo parece funcionar. Una fisura entre fantasía y realidad la impulsa a viajar al mundo humano junto a Ken. Entre humor, números musicales y guiños meta, la historia cuestiona estereotipos, identidad y expectativas. En el choque con la vida real, Barbie descubre que la imperfección puede ser el inicio de una libertad auténtica.",
+    "trailer": "https://www.youtube.com/embed/pBk4NYhWNMM",
+    "estreno": "2023-07-21",
+    "precios": { "estreno": 5.99, "normal": 3.49 }
+  },
+  {
+    "id": 4,
+    "titulo": "Godzilla x Kong: The New Empire",
+    "generos": ["Acción", "Monstruos"],
+    "imagen": "img/peliculas/gxk.jpg",
+    "sinopsis": "Un nuevo peligro surge desde la Tierra Hueca y amenaza el equilibrio entre titanes y humanidad. Godzilla y Kong, antiguos rivales, deben enfrentar una fuerza que supera sus límites. Con batallas colosales, ciudades al borde del colapso y tecnología de Monarch, la alianza improbable redefine el futuro del planeta. Espectáculo de escala gigantesca con energía pura de cine palomitero.",
+    "trailer": "https://www.youtube.com/embed/qqrpMRDuPfc",
+    "estreno": "2024-03-29",
+    "precios": { "estreno": 6.49, "normal": 3.79 }
+  },
+  {
+    "id": 5,
+    "titulo": "Spider-Man: Across the Spider-Verse",
+    "generos": ["Animación", "Superhéroes"],
+    "imagen": "img/peliculas/spiderverse2.jpg",
+    "sinopsis": "Miles Morales vuelve a encontrarse con Gwen Stacy y viaja por el multiverso, donde una comunidad de Spider-personas protege la coherencia de los mundos. El villano Spot y el concepto de ‘eventos canon’ ponen a prueba a Miles, que debe elegir entre obedecer reglas impuestas o salvar a quienes ama. Visualmente audaz, expande el mito de Spider-Man con corazón y riesgo.",
+    "trailer": "https://www.youtube.com/embed/cqGjhVJWtEg",
+    "estreno": "2023-06-02",
+    "precios": { "estreno": 5.99, "normal": 3.59 }
   }
 ]

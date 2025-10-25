@@ -1,0 +1,22 @@
+{
+  "1": [
+    { "autor": "Ana", "comentario": "Una secuela épica; el desierto se siente vivo.", "rating": 5 },
+    { "autor": "Luis", "comentario": "Acción y política mezcladas con gran estilo.", "rating": 4 }
+  ],
+  "2": [
+    { "autor": "María", "comentario": "Tensa y reflexiva; te deja pensando días.", "rating": 5 },
+    { "autor": "Pedro", "comentario": "Magnífica dirección y banda sonora abrumadora.", "rating": 4 }
+  ],
+  "3": [
+    { "autor": "Rocío", "comentario": "Divertida, inteligente y con mensaje claro.", "rating": 4 },
+    { "autor": "Iván", "comentario": "Visualmente brillante; humor y corazón.", "rating": 5 }
+  ],
+  "4": [
+    { "autor": "Sofía", "comentario": "Peleas enormes; pura adrenalina en IMAX.", "rating": 4 },
+    { "autor": "Javi", "comentario": "Kong y Godzilla robándose la pantalla.", "rating": 4 }
+  ],
+  "5": [
+    { "autor": "Nati", "comentario": "Arte y acción; Miles es inolvidable.", "rating": 5 },
+    { "autor": "Diego", "comentario": "Multiverso creativo con emoción real.", "rating": 5 }
+  ]
+}
